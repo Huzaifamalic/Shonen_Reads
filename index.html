@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anime Book Store</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 🌟 Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#"><i class="bi bi-book-half"></i> Anime Books</a>
+      <button class="navbar-toggler bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html"><i class="bi bi-house-door"></i> Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#Book"><i class="bi bi-book"></i> Books</a>
+          </li>
+          <li class="nav-item">
+            <!-- <a class="nav-link" href="about.html"><i class="bi bi-info-circle"></i> About</a> -->
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html"><i class="bi bi-telephone"></i> Contact</a>
+          </li>
+        </ul>
+      </div>
+      
+    </div>
+  </nav>
+
+  
+
+  <!-- 🥷 Hero Section -->
+  <section class="hero">
+    <div class="hero-content container">
+      <h1>Welcome to Anime Book World</h1>
+      <div class="typing">Discover Your Next Epic Adventure 📚</div>
+      <br>
+      <button>Explore Now</button>
+    </div>
+  </section>
+
+  <!-- 📚 Product Cards -->
+<section id="Book">
+  <div class="container text-center mt-5">
+    <h2 class="fw-bold text-purple">📚 All Books</h2>
+    <p class="text-muted mb-4">
+      Dive into the magical world of manga, manhwa, and light novels!<br>
+      From epic adventures and dark fantasies to heart-pounding action — explore our collection and find your next favorite story. 🌟
+    </p>
+  </div>
+
+  <div id="card_container" class="container">
+    <!-- Cards render from app.js -->
+  </div>
+</section>
+
+
+  <footer>© 2025 Anime Book Store - All Rights Reserved</footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
